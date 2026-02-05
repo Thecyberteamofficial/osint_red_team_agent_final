@@ -1,0 +1,8 @@
+app:
+  enable_live_mode: true
+  hash_sensitive_fields: true
+
+  openai:
+    api_key: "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"
+    model: "gpt-4.1-mini"
+    max_tokens: 800

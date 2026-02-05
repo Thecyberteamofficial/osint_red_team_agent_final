@@ -1,0 +1,26 @@
+public_sources:
+  licenses:
+    - "state.gov"
+    - "*.state.gov"
+
+  business_filings:
+    - "*.sos.state.*"
+    - "sos.state.*"
+
+  property_records:
+    - "*.county.*"
+    - "county.*"
+
+  social_media:
+    - "linkedin.com"
+    - "www.linkedin.com"
+    - "github.com"
+    - "www.github.com"
+
+  courts:
+    - "*.courts.*"
+    - "courts.*"
+
+blocked:
+  requires_login: true
+  data_brokers: true
